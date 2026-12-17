@@ -1,0 +1,13 @@
+fastapi
+uvicorn
+pydantic
+joblib
+scikit-learn==1.9.0
+pandas
+numpy
+python-dotenv
+python-multipart
+pymupdf
+pillow
+pytesseract
+google-genai
